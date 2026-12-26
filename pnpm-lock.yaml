@@ -173,8 +173,8 @@ importers:
         specifier: ^1.0.0
         version: 1.5.10
       '@stll/aho-corasick':
-        specifier: 1.0.4
-        version: 1.0.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
+        specifier: 2.1.0
+        version: 2.1.0
       '@types/node':
         specifier: 26.6.6
         version: 26.6.6
@@ -247,65 +247,65 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@emnapi/core@1.11.3':
-    resolution: {integrity: sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==}
+  '@emnapi/core@2.0.0-beta.6':
+    resolution: {integrity: sha512-gy6sVz/5Zd8ng/46NqnYvef/vGK36Xl4u42VikNBXC2w+T2ISp8x2yRG7yhSEMKTAlAcih3wv4CttlRV8Mg3LA==}
 
-  '@emnapi/runtime@1.11.3':
-    resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
+  '@emnapi/runtime@2.0.0-beta.6':
+    resolution: {integrity: sha512-V2j0kebemt51/qkCE7vG9O+XERr8PGKExGEV1JiaCyF/l03+8hAD22gxZkb1YfOQmfcJnrg2WresbRIx3M+TiA==}
 
-  '@emnapi/wasi-threads@1.2.3':
-    resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
+  '@emnapi/wasi-threads@2.3.0':
+    resolution: {integrity: sha512-fROxOJj+d7zgWn3oX53EV7ivZoHXQh6JxmtKKp5WmbiymusFC9aZSEujS1LjHHgxxCwxLhGn2Mtb+KknBq1ICw==}
 
   '@monyone/aho-corasick@1.5.10':
     resolution: {integrity: sha512-JZTI4b/OYa8TbXH3FToIyL4QGcgJ0C80eIgsigDCYCP474wydo6byR2k1m8y37mY4i11U0L46L2A564NZVzxOA==}
 
-  '@napi-rs/wasm-runtime@1.2.3':
-    resolution: {integrity: sha512-UMduMbqO5s5zF2NkNacMT/yK5Y5QiKvWr2+50bzIIxFDwVJ2h49b+oyjaCGPhJxd2/gC2x39EHv/gHVuu36x2Q==}
+  '@napi-rs/wasm-runtime@1.3.0':
+    resolution: {integrity: sha512-S3gO1nTb64lybyfaHQ4MCRqCvNK34ikSCjkd56vZfSYbOpAHJ+C8Word1j98tZ2J0U8Ao8tG/d4uhSusnNbjNA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     peerDependencies:
-      '@emnapi/core': ^1.7.1 || ^2.0.0-alpha.4
-      '@emnapi/runtime': ^1.7.1 || ^2.0.0-alpha.4
+      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
+      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
 
-  '@stll/aho-corasick-darwin-arm64@1.0.4':
-    resolution: {integrity: sha512-PGyqaKlzqg4sJqySWnqSt4Cj3PyBxwDu7a2eDyYth47ZIcCt9NyYYU7EsHQZj+rVbHlOqmmcmuCu7kwF7eBndg==}
-    engines: {node: '>= 18'}
+  '@stll/aho-corasick-darwin-arm64@2.1.0':
+    resolution: {integrity: sha512-pRe48KDw9wW8GwgxtW1gvGuTRTB8q6Cjftez4RJBoRQmufdwcAP3zFHHENBxLea0We3YoG7fT9workiBG1lLdg==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [arm64]
     os: [darwin]
 
-  '@stll/aho-corasick-darwin-x64@1.0.4':
-    resolution: {integrity: sha512-g5evE47d9TUUlaWSFUemqDuBR3Sx82gK9LA658POSmQoGDb0BIQ+pAZsm3fZM19rJ1dlCken+c8j4IHzemfv0Q==}
-    engines: {node: '>= 18'}
+  '@stll/aho-corasick-darwin-x64@2.1.0':
+    resolution: {integrity: sha512-0U1JJSaScP/35Y1GUBS67bCMvn+m5EOIGP0sGMV0eWskUprlYnZKTIwYaEnMYLnQuf/npviGeSWmMpufedV3bw==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [x64]
     os: [darwin]
 
-  '@stll/aho-corasick-linux-arm64-gnu@1.0.4':
-    resolution: {integrity: sha512-X6QppNV1UCrvxEAtasMClNEVMKEXIdD3t6lhakeQrSbFWWM8xRuMYoKFqeQLxYeCv2svwQFQUdSDF50CjlRYGA==}
-    engines: {node: '>= 18'}
+  '@stll/aho-corasick-linux-arm64-gnu@2.1.0':
+    resolution: {integrity: sha512-yNyXDstOtUWcfdaAs0y5c54xafbFt/WwEpWLogqmvfR/dmVQpEmfL7kggSeVNxi05wdUTqHTKFh7Tx7BdPamLA==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@stll/aho-corasick-linux-x64-gnu@1.0.4':
-    resolution: {integrity: sha512-7tRAKkxN4DGSVR7bweWlHsfisXoI+k/vrEMloYM2zc2iYLmNipeHOApbsX53WCBAjTGbjGcPQgf+JqqFyyp28A==}
-    engines: {node: '>= 18'}
+  '@stll/aho-corasick-linux-x64-gnu@2.1.0':
+    resolution: {integrity: sha512-SB26eTDtplsieH2Sts+AWZLn/YY0DUh9Lh187+iVZQ21ndUvMwK3u/BjhvAuEdx/CZRkkj7cGRZR9HpfxHrsxg==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@stll/aho-corasick-wasm32-wasi@1.0.4':
-    resolution: {integrity: sha512-p8ZEK02oT+PPN9CXqSb215aIvvNQ9ZQn+vfFXwzDcpsKxYjBoh8tuXwvK4km7U3HrgA02uPuPwrrtUB+HjiXsA==}
-    engines: {node: '>= 18'}
+  '@stll/aho-corasick-wasm32-wasi@2.1.0':
+    resolution: {integrity: sha512-7c1i9t8EHem8nl+wX5yrBMWo5eRqLHB3gIJ3fM8A/4viZFGOIvxETr7CRMjRY7h0xS8zGh1i64f4cIi37nNueA==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [wasm32]
 
-  '@stll/aho-corasick-win32-x64-msvc@1.0.4':
-    resolution: {integrity: sha512-GmRM/fwKqX8+Gx7oGp9ZUnteb5iBx5fz2xu91Oe33RSFW9CJjZJgilOvNnNaRU9mGQu32UGam0RKTPne6OcCHw==}
-    engines: {node: '>= 18'}
+  '@stll/aho-corasick-win32-x64-msvc@2.1.0':
+    resolution: {integrity: sha512-xANF8hy2W0I4sZtSwsEQkCfRJroMNQwdmIF/0/GLIQdwbcfZPQUPX39J+0KYXWpbM0HO7Of1s1+d3z584zEgBg==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [x64]
     os: [win32]
 
-  '@stll/aho-corasick@1.0.4':
-    resolution: {integrity: sha512-TY1CgNtWGLCTa/JnTHYlkAFA/1t4Y0DOJejAFyLuf4CDL+ZeExG17iZFH+PTDEX8zzxWmTXkE7VMPRpNV4ZVoA==}
-    engines: {node: '>= 18'}
+  '@stll/aho-corasick@2.1.0':
+    resolution: {integrity: sha512-M7IDarkejA+HOHgJCaPTWWhIWLaW1vydz4NYj/g1+mi5nowtBNFZTW/VS83EjCKXc9d6B67/y9ovuaiuIpHVpA==}
+    engines: {bun: '>=1.4.1', node: ^20.19.0 || ^22.13.0 || >=23.5.0}
 
   '@tybys/wasm-util@0.10.3':
     resolution: {integrity: sha512-F3fo1MYrRJYL3zER0OUOmkutjr1Vp23m7OsSgp7nq4SP6OqX6C/56XFIPAl5bt3zaBRjmW7SGz3u/6LwFpYcOg==}
@@ -487,65 +487,61 @@ snapshots:
   '@biomejs/cli-win32-x64@2.5.15':
     optional: true
 
-  '@emnapi/core@1.11.3':
+  '@emnapi/core@2.0.0-beta.6':
     dependencies:
-      '@emnapi/wasi-threads': 1.2.3
+      '@emnapi/wasi-threads': 2.3.0
       tslib: 2.8.1
     optional: true
 
-  '@emnapi/runtime@1.11.3':
+  '@emnapi/runtime@2.0.0-beta.6':
     dependencies:
       tslib: 2.8.1
     optional: true
 
-  '@emnapi/wasi-threads@1.2.3':
+  '@emnapi/wasi-threads@2.3.0':
     dependencies:
       tslib: 2.8.1
     optional: true
 
   '@monyone/aho-corasick@1.5.10': {}
 
-  '@napi-rs/wasm-runtime@1.2.3(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@napi-rs/wasm-runtime@1.3.0(@emnapi/core@2.0.0-beta.6)(@emnapi/runtime@2.0.0-beta.6)':
     dependencies:
-      '@emnapi/core': 1.11.3
-      '@emnapi/runtime': 1.11.3
+      '@emnapi/core': 2.0.0-beta.6
+      '@emnapi/runtime': 2.0.0-beta.6
       '@tybys/wasm-util': 0.10.3
     optional: true
 
-  '@stll/aho-corasick-darwin-arm64@1.0.4':
+  '@stll/aho-corasick-darwin-arm64@2.1.0':
     optional: true
 
-  '@stll/aho-corasick-darwin-x64@1.0.4':
+  '@stll/aho-corasick-darwin-x64@2.1.0':
     optional: true
 
-  '@stll/aho-corasick-linux-arm64-gnu@1.0.4':
+  '@stll/aho-corasick-linux-arm64-gnu@2.1.0':
     optional: true
 
-  '@stll/aho-corasick-linux-x64-gnu@1.0.4':
+  '@stll/aho-corasick-linux-x64-gnu@2.1.0':
     optional: true
 
-  '@stll/aho-corasick-wasm32-wasi@1.0.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@stll/aho-corasick-wasm32-wasi@2.1.0':
     dependencies:
-      '@napi-rs/wasm-runtime': 1.2.3(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-    transitivePeerDependencies:
-      - '@emnapi/core'
-      - '@emnapi/runtime'
+      '@emnapi/core': 2.0.0-beta.6
+      '@emnapi/runtime': 2.0.0-beta.6
+      '@napi-rs/wasm-runtime': 1.3.0(@emnapi/core@2.0.0-beta.6)(@emnapi/runtime@2.0.0-beta.6)
     optional: true
 
-  '@stll/aho-corasick-win32-x64-msvc@1.0.4':
+  '@stll/aho-corasick-win32-x64-msvc@2.1.0':
     optional: true
 
-  '@stll/aho-corasick@1.0.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
+  '@stll/aho-corasick@2.1.0':
     optionalDependencies:
-      '@stll/aho-corasick-darwin-arm64': 1.0.4
-      '@stll/aho-corasick-darwin-x64': 1.0.4
-      '@stll/aho-corasick-linux-arm64-gnu': 1.0.4
-      '@stll/aho-corasick-linux-x64-gnu': 1.0.4
-      '@stll/aho-corasick-wasm32-wasi': 1.0.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-      '@stll/aho-corasick-win32-x64-msvc': 1.0.4
-    transitivePeerDependencies:
-      - '@emnapi/core'
-      - '@emnapi/runtime'
+      '@stll/aho-corasick-darwin-arm64': 2.1.0
+      '@stll/aho-corasick-darwin-x64': 2.1.0
+      '@stll/aho-corasick-linux-arm64-gnu': 2.1.0
+      '@stll/aho-corasick-linux-x64-gnu': 2.1.0
+      '@stll/aho-corasick-wasm32-wasi': 2.1.0
+      '@stll/aho-corasick-win32-x64-msvc': 2.1.0
 
   '@tybys/wasm-util@0.10.3':
     dependencies:
